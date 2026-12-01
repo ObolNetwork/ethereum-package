@@ -102,11 +102,11 @@ def get_config(
     # Gloas builders charon requests bids from directly; the VC signs their builder
     # request auths for charon to aggregate. Teku's builder settings are global.
     if builder_config != None:
-        cmd.append("--Xbuilder-urls=" + ",".join(builder_config.urls))
-        cmd.append("--Xbuilder-min-bid={0}".format(builder_config.min_bid))
-        cmd.append("--Xbuilder-boost-factor={0}".format(builder_config.boost_factor))
+        cmd.append("--builder-urls=" + ",".join(builder_config.urls))
+        cmd.append("--builder-min-bid={0}".format(builder_config.min_bid))
+        cmd.append("--builder-boost-factor={0}".format(builder_config.boost_factor))
         cmd.append(
-            "--Xbuilder-max-execution-payment={0}".format(
+            "--builder-max-execution-payment={0}".format(
                 builder_config.max_execution_payment
             )
         )
