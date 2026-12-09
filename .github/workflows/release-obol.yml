@@ -12,7 +12,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        uses: actions/checkout@v4.3.1
         with:
           fetch-depth: 0
           ref: obol
@@ -71,7 +71,7 @@ jobs:
 
       - name: Tag failed
         if: failure()
-        uses: rtCamp/action-slack-notify@e31e87e03dd19038e411e38ae27cbad084a90661 # v2
+        uses: rtCamp/action-slack-notify@v2.3.3
         env:
           SLACK_CHANNEL: dev-stack-releases
           SLACK_COLOR: eb3d2c
